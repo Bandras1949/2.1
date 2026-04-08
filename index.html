@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestiák – 2.1 Sólyomszem Rendszer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f5f0e8;
+  --ink: #2e1f10;
+  --ink3: #8a6848;
+  --gold: #7a5030;
+  --border: #d6c9b0;
+}
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Cormorant Garamond", Georgia, serif;
+  max-width:700px;
+  margin:0 auto;
+  padding:48px 28px 72px;
+}
+.eyebrow {
+  font-family:"Cinzel", serif;
+  font-size:10px;
+  letter-spacing:.25em;
+  color:var(--ink3);
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.scene-title {
+  font-family:"Cinzel", serif;
+  font-size:30px;
+  font-weight:600;
+  color:var(--ink);
+  border-bottom:1px solid var(--border);
+  padding-bottom:16px;
+  margin-bottom:28px;
+  letter-spacing:.04em;
+}
+.scene-text {
+  font-size:18px;
+  line-height:1.6;
+  color:var(--ink);
+  letter-spacing:.01em;
+}
+.scene-text p {
+  margin-bottom:1em;
+  text-align:justify;
+  hyphens:auto;
+}
+.scene-text p.first::first-letter {
+  font-size:clamp(2.5em, 8vw, 3.4em);
+  float:left;
+  line-height:.82;
+  margin:.05em .12em 0 0;
+  color:var(--gold);
+  font-family:"Cinzel", serif;
+  font-weight:600;
+}
+.scene-image img {
+  width:100%;
+  border-radius:8px;
+  margin:32px 0 8px;
+  box-shadow:0 4px 24px rgba(0,0,0,.22);
+  display:block;
+}
+.scene-image figcaption {
+  font-size:14px;
+  color:var(--ink3);
+  text-align:center;
+  margin-bottom:24px;
+}
+.dialogue {
+  margin-left:1.25rem;
+  padding-left:1rem;
+  border-left:2px solid var(--border);
+  font-style:italic;
+}
+.divider {
+  width:48px;
+  height:1px;
+  background:linear-gradient(to right,transparent,var(--gold),transparent);
+  margin:40px auto 0;
+}
+@media (max-width: 480px) {
+  body { padding:32px 18px 56px; }
+  .scene-title { font-size:24px; }
+  .scene-text { font-size:17px; }
+}
+</style>
+</head>
+<body>
+  <div class="eyebrow">Bestiák · II. Fejezet</div>
+  <div class="scene-title">2.1 Sólyomszem Rendszer</div>
+  <div class="scene-text">
+    <p class="first">A Laktanya Bár a Belügyminisztérium hátsó traktusában bújt meg, mint egy eltitkolt bűn. A plafonon lassan forgó ventilátor nem a levegőt kavarta, csak a szagot terítette szét: izzadság, nedves posztó és az olcsó aftershave keveréke. A pult fölötti képernyőn a <strong>SÁRKÁNY</strong> némán tátogott – itt sem kíváncsiak a hangjára.</p>
+    <p>Nem hivatalos hely, mégis az, a Gladiátor kaszt itatója. A falakat kifakult kitüntetések és régi bevetések fotói borítják. Rendőrök, katonák, terrorelhárítók – azok, akiknek a munkája után általában takarítani kell.</p>
+    <p>A falon egy elektronikus kijelző vörösen villog: „SÓLYOMSZEM RENDSZER – Ellenőrzési fokozat: PIROS”. Alatta kisebb betűkkel: „Teljes spektrumú megfigyelés.” Senki sem nézett rá. Megszokták, mint a tapétát.</p>
+    <p>A bár forgalma csendes. Néhány egyenruhás a pultnál, mások az asztaloknál hajolnak össze. Íratlan szabály: az itt hallott szavak nem hagyhatják el a falakat. Elvileg.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/solyomszem-1.png" alt="A Laktanya Bár belső tere, a Sólyomszem Rendszer kijelzőjével.">
+    </figure>
+
+    <p>Farkas a bejáratnál megtorpant. Harminc év szolgálat alatt a szeme önálló életre kelt: nem arcokat látott, hanem potenciális veszélyforrásokat és menekülési útvonalakat. Régen büszke volt erre. Most csak fárasztónak érezte.</p>
+    <p>A hátsó sarokban megpillantotta akiket keresett. Medve a törzsasztalnál ült; előtte csaknem kiürült söröskorsó, arca komor, mint a viharfelhő. Mellette Sólyom, szeme állandó mozgásban. Egy túlpörgetett radar.</p>
+    <p>Farkas a pulthoz lépett. A csapos – egy kiszolgált Medve, egyenruhája már csak jelmez – szó nélkül töltött. Dupla whisky, jég nélkül. Tudta: van az a nap, amikor az ital nem luxus, hanem érzéstelenítő.</p>
+    <p>Farkas felhajtotta az első felét, a másodikkal a kezében az asztalhoz indult.</p>
+    <p class="dialogue">– Főnök – biccentett Medve. Nem állt fel. Itt nincsenek rangok, csak a közös sors.</p>
+    <p class="dialogue">– Farkas – Sólyom tekintete végigpásztázta, mintha vonalkódot olvasna le róla.</p>
+    <p>Farkas leült. Nem köszönt. A poharát szorongatta, bütykei kifehéredtek.</p>
+    <p class="dialogue">– Mi a baj, főnök? – kérdezte Medve. Hatalmas teste betöltötte a teret. Áradt belőle a nedves bunda és a lőpor szaga. A Nemzeti Biztonsági Szolgálat (NBSz) parancsnoka nem ismert félelmet, de most ő is halkabban beszélt.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/solyomszem-2.png" alt="Farkas, Medve és Sólyom a bár asztalánál.">
+    </figure>
+
+    <p>Farkas a pohara mélyére nézett.</p>
+    <p class="dialogue">– Ez a játék... – kezdte, aztán egy pillanatra elhallgatott. – Nem tetszik. Nem stimmel.</p>
+    <p class="dialogue">– A pontrendszer? – kérdezte Sólyom. Hangja vékony volt és precíz. Palaszürke egyenruháján semmi gyűrődés.</p>
+    <p class="dialogue">– A Pontvadászat – javította ki Medve, és belekortyolt a sörébe. – Így hívják a bestiáim. Mintha sport lenne.</p>
+    <p>Farkas megdörzsölte az állát.</p>
+    <p class="dialogue">– Túl átfogó. Túl... mindent akaró.</p>
+    <p>Sólyom felemelte tekintetét. A szeme csillogott, de nem érzelemtől, inkább a technikai lelkesedéstől.</p>
+    <p>– A <strong>SÓLYOMSZEM RENDSZERT</strong> aktiváltuk hozzá. A 4.0-ás verziót. Már nemcsak telefonokat, hanem az összes hálózati eszközt eléri. Okosórák, autók fedélzeti rendszerei, még a háztartási gépek is. Mesterséges intelligencia elemzi a mintázatokat.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/solyomszem-3.png" alt="A Sólyomszem Rendszer megfigyelési felülete és a szereplők reakciói.">
+    </figure>
+
+    <p class="dialogue">– Teljes spektrum – tette hozzá, és úgy ejtette ki a szavakat, mintha egy ízletes falatot nyelt volna le. Neki ez nem megfigyelés volt, hanem művészet. Videójáték élesben.</p>
+    <p>Farkas megmerevedett.</p>
+    <p class="dialogue">– A teljes lakosságra?</p>
+    <p class="dialogue">– Prioritási sorrend szerint – válaszolta Sólyom szenvtelenül. – Patrióták tabu. Az oligarchák... szürkék. A Szolgák és a Senkik a fókusz. Főként az újságírók. Negyvenkét aktív célpont. Róka jelölte ki őket.</p>
+    <p class="dialogue">– Az újságírók nemzetbiztonsági kockázat? – kérdezte hitetlenkedve Farkas, és hangja mélyebb lett. – A rendszert terrorelhárításra vettük. Papíron.</p>
+    <p>Medve kényelmetlenül fészkelődött. Neki a világ fekete-fehér: parancs és végrehajtás. A szürke zónákat nem szerette.</p>
+    <p class="dialogue">– Ne agyalj, főnök – mondta nyersen. – Katonák vagyunk. Végrehajtunk. Te mondtad.</p>
+    <p>Farkas felnézett.</p>
+    <p class="dialogue">– De meddig? – A kérdés ott lebegett a füstös levegőben.</p>
+    <p>Sólyom előrehajolt.</p>
+    <p class="dialogue">– Az adatok nem hazudnak. Ott van az a Szamár... újságíró. A rendszer látja, kivel találkozik, mit ír, mit gondol.</p>
+    <p class="dialogue">– Ez törvényes?</p>
+    <p>Sólyom feje oldalra billent, mint egy kíváncsi madáré.</p>
+    <p class="dialogue">– Gyakorlatilag az. Róka és Bagoly elintézte. A <strong>SÁRKÁNY</strong> aláírta. Törvényes.</p>
+    <p>Persze – gondolta Farkas keserűen. – Törvény az, amit a <strong>SÁRKÁNY</strong> mond.</p>
+    <p class="dialogue">– A szakszervezetis Birkát is figyeljük – folytatta Sólyom. – Tudnunk kell, kik szervezkednek.</p>
+    <p class="dialogue">– Szervezkednek? – kérdezte Farkas. – Azt hittem, csak leltározunk.</p>
+    <p>Sólyom és Medve összenéztek.</p>
+    <p class="dialogue">– A leltár csak az első lépés – mondta Medve. – Aztán jön a... takarítás. Sok a svábbogár.</p>
+    <p>Farkas kezében megremegett a pohár. Kiitta a maradékot. A torka égett, de a feszültség nem oldódott.</p>
+    <p class="dialogue">– Ez nem biztonságpolitika – mondta halkan. – Ez valami más.</p>
+    <p>A bárban a hangulat megváltozott. A levegő fagyosabb lett. Farkas érezte a hátán a tekinteteket. Vajon ki jelent Darázsnak? Ki jelent közvetlenül a <strong>SÁRKÁNY</strong>-nak?</p>
+    <p class="dialogue">– A rendszer működik – mondta Sólyom nyugodtan. – Bízni kell benne. Te mindig bíztál a rendszerben, Farkas.</p>
+    <p class="dialogue">– Van határ – mondta Farkas, szinte csak magának.</p>
+    <p>A mondat súlyosabban csapódott az asztalra, mint az üres pohár.</p>
+    <p>Sólyom szeme élesen villant.</p>
+    <p class="dialogue">– Vigyázz, barátom. A SÓLYOMSZEM mindent hall.</p>
+    <p class="dialogue">– És ki figyeli a megfigyelőket? – kérdezte Farkas.</p>
+    <p>Sólyom nem válaszolt azonnal. Tekintete Farkasra szegeződött, elemezte, mint egy adatcsomagot. A szünet egy másodperccel hosszabb volt a szokásosnál.</p>
+    <p class="dialogue">– Mi figyelünk mindenkit. A <strong>SÁRKÁNY</strong> figyel minket.</p>
+    <p>Farkas telefonja megrezzent a zsebében. Nem kellett megnéznie. Tudta, ki az. Újabb parancs.</p>
+    <p>Felállt.</p>
+    <p class="dialogue">– Holnap reggel eligazítás pontban hatkor – mondta hivatalos hangon, mintha az előző beszélgetés meg sem történt volna.</p>
+    <p>Medve bólintott. Sólyom csak nézett.</p>
+    <p>Farkas elindult a kijárat felé. Érezte a hátán a tekinteteket, a kamerákat, a láthatatlan hálót.</p>
+    <p>Az ajtó becsukódott mögötte. Odakint az éjszaka hideg. A telefon újra rezzent.</p>
+    <p><em>Parancs.</em> Ez a szó harminc évig pajzs volt. Most hirtelen nehéz lett, mint a béklyó. Farkas megigazította az övét. Szorított. Minden szorított.</p>
+    <p>Elindult a sötét utcán. Léptei kopogtak a kövön, de a visszhang már nem tűnt olyan magabiztosnak, mint régen.</p>
+    <div class="divider"></div>
+  </div>
+</body>
+</html>
